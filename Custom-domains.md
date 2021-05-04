@@ -1,8 +1,9 @@
 To create a custom domain for your blog you'll have to register a domain with a domain registrar such as Domain.com. Once you have a domain registered, add the following DNS record:
 
-|Type  |Name	| Content	|TTL|
-|CNAME |	{your domain}	|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com	|3600|
-|TXT    |	{your domain} |	look-for-the-bear-necessities| 3600|
+|Type|Name| Content|TTL|
+---|---|---|---
+|CNAME |{your domain} |shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
+|TXT   |{your domain} |	look-for-the-bear-necessities| 3600|
 
 Back in the kaoblog dashboard, add the domain to the Custom Domain field.
 
