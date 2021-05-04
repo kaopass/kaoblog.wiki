@@ -24,5 +24,4 @@ If you would like to have a www subdomain (eg: https://www.example.com) add the 
 ---|---|---|---
 |CNAME |www|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 
-![]
-(https://camo.githubusercontent.com/c7a467ca9f63204fe6902f56b206c6d7ff4d5dedb7c855318dae65d03785b7f4/68747470733a2f2f696d6775722e636f6d2f426e49304d4a4c2e706e67)
+![](https://camo.githubusercontent.com/c7a467ca9f63204fe6902f56b206c6d7ff4d5dedb7c855318dae65d03785b7f4/68747470733a2f2f696d6775722e636f6d2f426e49304d4a4c2e706e67)
