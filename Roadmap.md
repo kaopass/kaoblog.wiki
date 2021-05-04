@@ -19,10 +19,10 @@
 * RSS feed
 
 # Under consideration
-Code highlighting
-Mermaid flowcharts
-Email to post
-Blog API
-SSL certificates for custom domains
+* Code highlighting
+* Mermaid flowcharts
+* Email to post
+* Blog API
+* SSL certificates for custom domains
 
 # Completed
